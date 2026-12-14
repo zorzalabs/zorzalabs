@@ -1,69 +1,22 @@
-## 👋 Hey, I'm Joachim
+## Hi, I'm Joachim
 
-I'm a developer interested in:
+I study Data Science & AI at Leiden University. Under the name **Zorza Labs** I build games and AI experiments and put them out where people can actually play them.
 
-* 🧠 AI, Databases, Machine Learning
-* ⚙️ Building cool things with
-* 🚀 Learning fast & shipping projects
+### Projects
 
----
+**[Handel](https://github.com/zorzalabs/handel)**: LLM agents, scripted bots and a self-play RL agent haggle over a Monopoly-style board. Who negotiates best?
+▶ [Live demo](https://zorzalabs.github.io/handel/)
 
-## 🔥 Featured Projects
+**[Bloomworks](https://zorzalabs.itch.io/bloomworks)**: a cozy automation game where the machines are plants. Restore an old botanical estate, one greenhouse at a time. Play it in your browser on itch.io.
 
-### 🧩 Wafer Defect Detection
+### More projects
 
-AI-powered semiconductor wafer defect detection with multi-class classification, real-time analytics, and explainability.
+- **[Wafer Defect Detection](https://github.com/zorzalabs/wafer-defect-detection)**: detects four kinds of semiconductor wafer defects with a CNN, with Grad-CAM heatmaps and a FastAPI dashboard.
+- **[Song Recommendation](https://github.com/zorzalabs/song-recommendation-engine)**: suggests similar songs from Spotify audio features using cosine similarity and K-Means, in a Streamlit app.
+- **[MochiMate](https://github.com/zorzalabs/mochimate)**: a cozy study companion desktop app where a virtual pet grows alongside your study habits.
 
-🎯 Multi-Class Detection: 4 defect types (Normal, Scratch, Spot, Crack)
-🔥 GradCAM Heatmaps: Visual defect localization
-📊 Real-Time Analytics: Live statistics and trend charts
-🗄️ Database Integration: SQLite prediction history
-📦 Batch Processing: Analyze up to 20 images at once
-📄 PDF Reports: Professional quality reports
-🐳 Docker Ready: Containerized deployment
+**Tech:** Python · TypeScript · PyTorch · scikit-learn · pandas · OpenCV · FastAPI · Streamlit · React · Electron · Tailwind · Docker · AWS
 
-🔗 [Link](https://github.com/poprostujoachim/wafer-defect-detection)
+### Find me
 
-### 🌱 MochiMate
-
-A cozy virtual-pet productivity desktop app where your study habits help your companion grow and evolve.
-
-✨ Virtual pet evolution system  
-📚 Pomodoro-style study sessions  
-🎨 Cozy pixel-inspired UI  
-💖 Mood & progression mechanics  
-🖥️ Desktop app built with Electron + React  
-⚡ Smooth animations and interactive experience 
-
-🔗 [Link](https://github.com/poprostujoachim/mochimate)
-
-### 🧪 Song Recommendation
-
-A machine learning-based music recommendation system that suggests similar songs using Spotify audio features.
-
-🎧 Cosine similarity recommendations  
-📊 K-Means clustering  
-🧠 Feature engineering & preprocessing  
-📈 Interactive Streamlit dashboard  
-
-🔗 [Link](https://github.com/poprostujoachim/song-recommendation-engine.git)
-
----
-
-## 🛠 Tech Stack
-
-* Languages: Python / C++ / SQL / TypeScript / JavaScript
-* Frontend & Desktop: React / Electron / TailwindCSS / Framer Motion
-* AI / Data: TensorFlow / Pandas / Scikit-learn / OpenCV
-* Tools: Git / GitHub / Docker / SQLite 
-* Currently learning: RAG / MCP
-
----
-
-## 🌍 Find me
-
-* LinkedIn: [Link](https://www.linkedin.com/in/joachim-wiczy%C5%84ski-2b6821371?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BOii%2B8NAgR3uzsKY64kXY5Q%3D%3D)
-
----
-
-> "Build things. Break things. Learn fast."
+[YouTube](https://www.youtube.com/@Zorzalabs) · [LinkedIn](https://www.linkedin.com/in/joachim-wiczynski) · [itch.io](https://zorzalabs.itch.io/)
